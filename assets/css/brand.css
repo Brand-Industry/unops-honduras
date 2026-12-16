@@ -269,3 +269,12 @@ footer .wrap{padding-block:22px;display:flex;flex-wrap:wrap;gap:8px 20px;justify
 .status-line span::before{content:"✓ ";opacity:.8}
 .btn-link{display:inline-flex;align-items:center;gap:6px;background:var(--navy);color:var(--bg);text-decoration:none;font:600 14px var(--f-body);padding:10px 16px;border-radius:999px}
 .btn-link:hover{filter:brightness(1.1)}
+
+/* ---------- Estado completado (verde) ---------- */
+:root{--ok-bg:#1f7a4d;--ok-fg:#ffffff;--ok-soft:#e3f4ea}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ok-bg:#3fb57a;--ok-fg:#0f1a14;--ok-soft:#1d3a2b}}
+:root[data-theme="dark"]{--ok-bg:#3fb57a;--ok-fg:#0f1a14;--ok-soft:#1d3a2b}
+.module .status.done{background:var(--ok-bg);color:var(--ok-fg)}
+.module .status.done::before{content:"✓ "}
+a.module:has(.status.done){border-color:var(--ok-bg);box-shadow:inset 4px 0 0 var(--ok-bg)}
+.status-line.done span{background:var(--ok-bg);color:var(--ok-fg)}
